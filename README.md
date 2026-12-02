@@ -5,7 +5,7 @@ UAVibes is a proof-of-concept system that derives a cryptographic key from the p
 This repository accompanies the paper:
 
 > *UAVibes: Tamper-Evident Drone Authentication from IMU and Motor Characteristics*  
-> Anonymous Submission — USENIX Security 2027
+> Anonymous Submission — Under review
 
 ---
 
@@ -262,7 +262,7 @@ df, fs = load_session("data/fixed_rig/droneA/converted/20261001_120000_droneA_s0
 @inproceedings{uavibes2027,
   title     = {{UAVibes}: Tamper-Evident Drone Authentication from {IMU} and Motor Characteristics},
   author    = {Anonymous},
-  booktitle = {Proceedings of the 36th USENIX Security Symposium},
+  booktitle = {Under review},
   year      = {2027}
 }
 ```
