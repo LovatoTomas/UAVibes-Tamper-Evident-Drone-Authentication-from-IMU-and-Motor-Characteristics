@@ -315,9 +315,9 @@ def figures(G: pd.DataFrame, I: pd.DataFrame, TH: pd.DataFrame) -> None:
     fig.savefig(FIG / "fig15_soglia_velocita.png", dpi=200)
     plt.close(fig)
 
-    # fig16: wrong symbols, genuine (with refresh) vs impostors (five-day set)
+    # fig16: wrong symbols, genuine (with refresh) vs impostors (all 222)
     g = G[G.refresh].wrong.values
-    i = I[I.set == "five-day"].wrong.values
+    i = I.wrong.values
     bins = np.arange(-0.5, 41.5, 1)
     fig, ax = plt.subplots(figsize=(5.2, 2.8))
     ax.hist(g, bins=bins, color=BLUE, label=f"genuine ({len(g)})", rwidth=0.85)
